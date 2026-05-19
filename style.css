@@ -1,0 +1,422 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@400..700&family=Dela+Gothic+One&family=Edu+AU+VIC+WA+NT+Guides:wght@400..700&family=Goldman:wght@400;700&family=Hachi+Maru+Pop&family=Hina+Mincho&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Kiwi+Maru&family=M+PLUS+1p&family=Michroma&family=Mochiy+Pop+P+One&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+NZ+Guides&family=Slackside+One&family=Tsukimi+Rounded&family=Yuji+Mai&family=Yuji+Syuku&family=Zen+Antique&display=swap');
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    background: rgb(227, 255, 253);
+    justify-content: center;
+}
+
+/* ===========================
+   TOP SECTION
+=========================== */
+.top-section 
+{
+  width: 100%;
+  padding: 28px 20px 0;
+  text-align: center;
+  clear: both;
+  margin: 0 auto;
+}
+
+
+/* Judul "１０月の限定" */
+.main-title
+        {
+        font-size: 100px;
+        font-weight: 900;
+        white-space: nowrap;
+        display: block;
+        line-height: 1;
+        letter-spacing: 4px;
+        margin-bottom: 2px;
+        color: #00a0b8 !important;
+        -webkit-text-fill-color: #00a0b8 !important;
+        background: none !important;
+        text-align: center;
+        }
+
+/* "メニュー！" */
+.subtitle {
+  font-size: 50px;
+  font-weight: 900;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  letter-spacing: 0px;
+  white-space: nowrap;
+  text-align: center;
+  font-family: "Dela Gothic One", sans-serif;
+}
+
+.navbar ul
+{
+    list-style-type: none;
+    background-color: rgb(255, 255, 255);
+    padding: 0px;
+    margin: 0;
+    overflow: hidden;
+}
+
+.navbar a
+{
+    color: blue;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover
+{
+    background-color: black;
+}
+
+.navbar li
+{
+    float: left;
+    font-size: 20px;
+    font-family: "Michroma", sans-serif;
+    margin: 20px;
+}
+
+*   {
+        box-sizing: border-box;
+    }
+
+    .ramencontainer
+        {
+            display: flex;
+            justify-content: center;
+            align-items: auto;
+            height: 400px;
+            padding-top: 50px;
+        }
+    .gallery 
+    {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .image 
+    {
+        position: relative;
+        margin: 0 -50px;
+        z-index: 1;
+        transition: .3s;
+    }
+
+    .image img 
+    {
+        width: 240px;
+        height: auto;
+        
+    }
+
+    .image:hover 
+    {
+        transform: translate(-20px)
+        z-index: 2;
+    }
+
+    .image:hover
+    {
+        box-shadow: 0px 8px 30px; rgba(0,0,0,0,3);
+    }
+
+    #myheader
+    {
+        background-color: darkblue;
+        color: maroon;
+        padding: 40px;
+        text-align: center;
+        font-size: 75px;
+        -webkit-text-stroke: 3px white;
+        font-family: "Dela Gothic One", sans-serif;
+    }
+    .wrapper
+        {
+            margin: 0 auto; 
+            width: 1000px;
+            overflow: hidden;
+        }
+
+/* ===========================
+   3 FOTO MANGKUK
+=========================== */
+.bowl-showcase 
+{
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.bowl-card 
+{
+  border: none;
+  box-shadow: none;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.bowl-card.left 
+{
+  width: 400px;
+  height: 400px;
+  margin-right: -80px;
+  margin-bottom: 25px;
+  z-index: 1;
+}
+
+.bowl-card.center 
+{
+  width: 480px;
+  height: 480px;
+  z-index: 3;
+}
+
+.bowl-card.right 
+{
+  width: 400px;
+  height: 400px;
+  margin-left: -80px;
+  margin-bottom: 25px;
+  z-index: 1;
+}
+
+.bowl-card img 
+{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  mix-blend-mode: multiply;
+}
+
+
+#myheader3
+{
+    background-color: rgb(209, 209, 255);
+    color: white;
+    padding: 20px;
+    text-align: left;
+    font-size: 30px;
+    -webkit-text-stroke: 3px black;
+    border-radius: 24px 24px 24px 24px;
+    box-sizing: border-box;
+    width: 30%;
+}
+
+.bottom-section {
+  width: 100%;
+  background: #8b0000;
+  padding: 20px 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.store-tabs 
+{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+  z-index: 2;
+}
+
+.tab-btn 
+{
+  background: rgba(148, 168, 240, 0.6);
+  border: 2px solid rgba(148, 168, 240, 0.6);
+  border-radius: 24px;
+  padding: 24px 36px;
+  color: #000000;
+  font-size: 25px;
+  font-weight: 800;
+  font-family: 'Noto Sans JP', sans-serif;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.tab-btn:hover 
+{
+  background: #fff;
+  color: #8b0000;
+}
+
+.menu-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+  box-sizing: border-box;
+  width: 50%;
+  padding: 0 16px;
+  z-index: 2;
+}
+
+.menu-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.menu-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.menu-info-box {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 12px;
+  padding: 12px 14px;
+  flex: 1;
+  min-width: 0;
+  z-index: 2;
+}
+
+.menu-name {
+  font-size: 30px;
+  font-weight: 900;
+  color: #212121;
+  margin: 0 0 4px;
+  font-family: "Mochiy Pop P One", sans-serif;
+  font-weight: 400;
+  z-index: 2;
+}
+
+.menu-tagline {
+  font-size: 20px;
+  color: #e65e5e;
+  font-weight: 700;
+  margin: 0 0 6px;
+  -webkit-text-stroke-color: whitesmoke;
+  z-index: 2;
+}
+
+.menu-desc {
+  font-size: 15px;
+  color: #e97f7f;
+  line-height: 1.5;
+  margin: 0 0 6px;
+  z-index: 2;
+}
+
+.menu-note 
+{
+  font-size: 10px;
+  color: #999;
+  line-height: 1.4;
+  z-index: 2;
+}
+
+.menu-bowl 
+{
+  width: 110px;
+  height: 110px;
+  overflow: hidden;
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.menu-bowl img 
+{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  align-items: center;
+}
+
+.banner
+{
+    background-color: rgb(3, 3, 104);
+    color: white;
+    padding: 20px;
+    align-items: center;
+    border-radius: 24px 24px 24px 24px;
+    box-sizing: border-box;
+    margin-top: 30px auto 0;
+    text-align: center;
+    z-index: 2;
+}
+
+.banner img
+  {
+    width: 500px;
+    z-index: 2;
+  }
+
+.location-card
+{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+  box-sizing: border-box;
+  width: 40%;
+  padding: 0 16px;
+}
+
+.location-info-box
+{
+  background: wheat;
+  padding: 12px 14px;
+  flex: 1;
+  min-width: 0;
+}
+
+.location-place
+{
+  font-size: 25px;
+  color: #789870;
+  line-height: 1.5;
+  margin: 0 0 6px;
+}
+
+.location-note
+{
+  font-size: 15px;
+  color: #789870;
+  line-height: 1.4;
+}
+
+.deco
+{
+  position: relative;
+}
+
+.deco-lentera-kiri
+{
+  position: absolute;
+  left: 0;
+  bottom: 800px;
+  width: 400px;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+.deco-lentera-kanan
+{
+  position: absolute;
+  right: 100px;
+  bottom: 700px;
+  width: 250px;
+  opacity: 0.8;
+  z-index: 0;
+}
+
+.deco-mie
+{
+  position: absolute;
+  right: -150px;
+  bottom: -250px;
+  width: 600px;
+  opacity: 0.8;
+  z-index: 1;
+}
